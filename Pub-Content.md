@@ -7,6 +7,7 @@ Long Description (300-350 words that describe the book and offer a benefit—thi
 Long Description of the book can be divided into 4 parts,
 
 Part 1 - Focusing on what is the reason or a need to write a book on current technology. Briefly mentioning the shortcoming and how the same can be addressed OR how this technology would enhance process. 
+
 The insight provided by Big Data has become a prerequisite for companies to remain competitive in the emerging world. Creating an open source software project, Hadoop has becoming an integral part of a company’s IT ecosystem. Now the speed at which a company can generate business insights out of big data is vital to the data they have available when making important business decisions. The challenge is how to integrate new Big Data applications and processes into existing IT processes, enabling data scientists’ developers and business analysts, without causing major disruption and impacting businesses-usual operations. This book explores why organizations need a workflow engine to support their Big Data Hadoop environment. It also highlights the main open source workflow solutions available today and exposes the limitations of these solution
 
 Part 2 - Here we start the paragraph with “The Title” and how this new technology can bring about the needed change/enhancement in the current scenario. 
